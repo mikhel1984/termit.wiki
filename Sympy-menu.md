@@ -28,9 +28,31 @@ a*b  -->  2*x*b
 sqrt(2)  -->  1.41421356
 ```
 ## Ratio
+Operations with rational expressions.
 
+**Cancel** - transform any rational function into the standard canonical form.
+```
+1/x + 1/(x+1)  -->  (2*x+1)/(x^2+x)
+```
+**Apart** - partial fraction decomposition
+```
+(2*x+1)/(x^2+x)  -->  1/(x+1) + 1/x
+```
 ## Power
+Operations with powers. 
 
+**Expand exp** - expand an expression in exponent.
+```
+x^(a+b)  -->  x^a*x^b
+```
+**Expand base** - expand an expression in base.
+```
+(x*y)^a  -->  x^a*y^a
+```
+**Simplify** - simplify an exponent.
+```
+x^a*x^b  -->  x^(a+b)
+```
 ## Trig
 
 ## Log
