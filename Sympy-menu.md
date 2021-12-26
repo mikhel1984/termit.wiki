@@ -54,7 +54,30 @@ x^(a+b)  -->  x^a*x^b
 x^a*x^b  -->  x^(a+b)
 ```
 ## Trig
+Operations with trigonometric equations.
 
+**Expand** - expand function of sum or double of angles.
+```
+cos(a+b)  -->  cos(a)*cos(b) - sin(a)*sin(b)
+```
+**Simplify** - simplify using trigonometric identities.
+```
+sin(x)*tan(x)/sec(x)  -->  sin(x)^2 
+```
 ## Log
+Operations with logarithms.
 
+**Expand** - expand product or power in a logarithm argument.
+```
+log(x*y^2)  -->  log(x) + 2*log(y)
+```
+**Combine** - simplify sum of logarithms. 
+```
+log(x) - log(y)  -->  log(x/y)
+```
 ## Settings
+Choose options for parsing and manipulations. 
+
+**Evaluate** - evaluate an expression during the parsing operation (_False_ by default).
+
+**Power as ^** - use symbol '^' for power (_True_ by default).
