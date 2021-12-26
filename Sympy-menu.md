@@ -1,5 +1,32 @@
 ## Base
+Common operations.
 
+**Expand** - expand brackets in an expression. 
+```
+(x+a)*(y+b)  -->  x*y + x*b + y*a + a*b
+```
+**Factor** - transform into the product of irreducible factors.
+```
+x*y + x*b + y*a + a*b  -->  (x+a)*(y+b)
+```
+**Simplify** - apply all available functions to simplify an expression.
+```
+sin(x)^2 + cos(x)^2  -->  1
+```
+**Collect** - collect common powers of a term in an expression. Open dialog to choose the variable.
+```
+e.g. for 'x':
+a^x + b*x + x^2  -->  x*(a+b) + x^2
+```
+**Subs** - substitute one variable or expression to another. Open dialog to choose the initial and final expressions.
+```
+e.g. change 'a' to '2*x'
+a*b  -->  2*x*b
+```
+**Evalf** - evaluate a float point expression.
+```
+sqrt(2)  -->  1.41421356
+```
 ## Ratio
 
 ## Power
