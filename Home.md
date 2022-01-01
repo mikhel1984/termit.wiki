@@ -20,7 +20,7 @@
 * Find next (Ctrl+G) - find the selected text without menu.
 * Find and Replace (Ctrl+R) - replace the found text with another string. 
 
-**Sympy** - symbolic operations.
+[Sympy](https://github.com/mikhel1984/termit/wiki/Sympy-menu) - symbolic operations.
 
 **Help** - additional information.
 * About - short reference. 
