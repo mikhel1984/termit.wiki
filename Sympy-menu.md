@@ -1,3 +1,5 @@
+The list of _sympy_ commands available in _TermIt_.
+
 ## Base
 Common operations.
 
